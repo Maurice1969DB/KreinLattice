@@ -2,7 +2,9 @@
 
 A Lean 4 / Mathlib formalization of the paper
 
-> M. P. van Loon, *A lattice characterization of Krein spaces*.
+> M. P. van Loon, *A lattice characterization of Krein spaces*. Preprint on Zenodo,
+> [doi:10.5281/zenodo.25495677](https://doi.org/10.5281/zenodo.25495677) (this DOI always
+> points to the latest version).
 
 The paper characterizes the lattices of closed subspaces of Krein spaces among lattices with
 an involution x ↦ x′ in which an element may meet its own complement (x ⋏ x′ ≠ 0,
@@ -103,4 +105,6 @@ Whether the definitions match the paper is a matter of reading them. The relevan
 ## License and citation
 
 The code is licensed under the Apache License 2.0 (see [`LICENSE`](LICENSE)).
-To cite it, see [`CITATION.cff`](CITATION.cff).
+To cite it, see [`CITATION.cff`](CITATION.cff); the code has the DOI
+[10.5281/zenodo.25564380](https://doi.org/10.5281/zenodo.25564380), the paper the DOI
+[10.5281/zenodo.25495677](https://doi.org/10.5281/zenodo.25495677).
