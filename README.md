@@ -102,6 +102,27 @@ Whether the definitions match the paper is a matter of reading them. The relevan
 * `KreinModelRC`, `KreinModelℍ` ([`Main/Theorem.lean`](KreinLattice/Main/Theorem.lean)):
   what "Krein space" means in the main theorem.
 
+## Where to go from here
+
+Anyone is welcome to build on this work, on the mathematics or on the code; the licenses
+allow it and there is no need to ask. Some starting points:
+
+* **Open questions from the paper** (Section 8).
+  1. Is there a weaker lattice condition than (K3) that still identifies the division ring?
+  2. The lattice of a Krein space with isotropic vectors is not orthomodular, so Gleason's
+     theorem does not apply. Which functions on it play the role of measures?
+  3. Describe the automorphisms of a Krein lattice; one expects them to be unitary or
+     antiunitary up to a sign of the form.
+* **Not yet formalized.**
+  1. Over ℍ, the equivalence of `HForm.KreinWithJ` with the definition of a Krein space used
+     over ℝ and ℂ (`Form.KreinSpaceStd`).
+  2. A standalone theorem that all maximal orthogonal families of atoms below a splitting
+     element have the same cardinality (now contained in `Splitting/Dimension.lean`).
+  3. That separability of the space implies the countability hypothesis of
+     `HForm.separable_rc` and `HForm.separable_ℍ`.
+  4. The coordinatization lemma under its weaker hypothesis (four orthogonal non-isotropic
+     atoms instead of K1–K3), and `HForm.hilbert_example` over ℍ.
+
 ## License and citation
 
 The code is licensed under the Apache License 2.0 (see [`LICENSE`](LICENSE)).
