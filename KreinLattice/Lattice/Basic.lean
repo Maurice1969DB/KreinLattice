@@ -15,7 +15,7 @@ all notation is scoped to the namespace `KreinLattice`.
 
 ## Main results
 
-* `no_isotropic_atom` (Lemma 1 (1) of the paper): no isotropic atom lies below an ordinary
+* `no_isotropic_atom` (Lemma 2.3(1) of the paper): no isotropic atom lies below an ordinary
   element;
 * `compl_ordinary`: if `p ⋏ p′ = 0` and the orthomodular law holds below `p′`, then `p′` is
   ordinary.
@@ -100,9 +100,9 @@ theorem meet_comm' (a b : α) : a ⋏ b = b ⋏ a :=
 theorem orth_symm {a b : α} (h : a ≼ b′) : b ≼ a′ := by
   simpa only [R1] using R2 a (b′) h
 
-/-! ### Lemma 1 (1) -/
+/-! ### Lemma 2.3(1) -/
 
-/-- **Lemma 1 (1).** No isotropic atom lies below an ordinary element. -/
+/-- **Lemma 2.3(1).** No isotropic atom lies below an ordinary element. -/
 theorem no_isotropic_atom [AC α] {q a : α} (hq : Ordinary q)
     (ha : IsLatAtom a) (haq : a ≼ q) : ¬ a ≼ a′ := by
   intro hiso

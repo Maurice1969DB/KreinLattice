@@ -83,7 +83,7 @@ def Coordinatization.iso (c : Coordinatization α B) (hN : B.NonDegenerate) :
     (fun x ↦ Subtype.ext (c.compl x))
 
 /-- If a Krein lattice is coordinatized by `L(E)`, then `E` is infinite-dimensional: the atoms
-of the Solèr sequence are orthogonal and non-isotropic (Lemma 1), and so are their images. -/
+of the Solèr sequence are orthogonal and non-isotropic (Lemma 2.3(1)), and so are their images. -/
 theorem infinite_of_krein [AC α] (K : KreinLatticeK3 α) (c : Coordinatization α B)
     (hN : B.NonDegenerate) : ¬ FiniteDimensional D E := by
   let i := c.iso hN
@@ -169,7 +169,7 @@ def KreinModelℍ (α : Type w) [RelLattice α] : Prop :=
 `x ≼ y → y′ ≼ x′` (`RelLattice`); `x ⋏ x′ = 0` is not assumed. Then the following are
 equivalent:
 
-1. `α` is a Krein lattice:
+1. `α` satisfies (A) and (I) and is a Krein lattice:
    * (A) `α` is atomistic and satisfies the covering law (`AC`);
    * (I) the join of two distinct atoms lies above a third atom (`ThirdAtom`);
    * there is an element `p` with (K1) `p ⋏ p′ = 0`, (K2) the orthomodular law below `p` and
@@ -178,7 +178,8 @@ equivalent:
    (`M′′ = M`, with `M′` the orthogonal complement) of an infinite-dimensional Krein space `E`
    over ℝ, ℂ or the quaternions ℍ (`KreinModelRC`, `KreinModelℍ`).
 
-No results from the literature are assumed: Holland's Theorem 3.6, Solèr's theorem and the
+No results from the literature are assumed: the Birkhoff–von Neumann theorem on polarities
+(Holland's Theorem 3.6), Solèr's theorem and the
 Amemiya–Araki theorem are proved in this library. -/
 theorem krein_theorem (α : Type w) [RelLattice α] :
     (AC α ∧ ThirdAtom α ∧ Nonempty (KreinLatticeK3 α)) ↔

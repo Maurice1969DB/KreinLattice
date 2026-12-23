@@ -30,7 +30,8 @@ variable {B : E →ₛₗ[I] E →ₗ[K] K}
 variable (α B) in
 /-- **A coordinatization `L ≅ L(E)`**: a surjective map from the lattice to the closed subspaces
 that preserves and reflects the order and commutes with `′` (injectivity follows from the
-order). This is what Step 0 (Holland 1995, Theorems 3.5 and 3.6) provides. -/
+order). This is what Lemma 5.3 of the paper (Holland 1995, Theorems 3.5 and 3.6)
+provides. -/
 structure Coordinatization where
   /-- The map. -/
   f : α → Closed B

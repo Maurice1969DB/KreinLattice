@@ -80,7 +80,7 @@ structure SolerSeq (q : α) where
     harm (a n) (a (n + 1)) r s = (c n)′ ⋏ (a n ⋎ a (n + 1))
 
 /-- The atoms of a Solèr sequence below an ordinary `q` are pairwise distinct: `aᵢ = aⱼ` with
-`i ≠ j` would give an isotropic atom below `q`, excluded by Lemma 1 (1). -/
+`i ≠ j` would give an isotropic atom below `q`, excluded by Lemma 2.3(1). -/
 theorem SolerSeq.distinct [AC α] {q : α} (hq : Ordinary q) (S : SolerSeq q)
     {i j : Nat} (hij : i ≠ j) : S.a i ≠ S.a j := by
   intro heq

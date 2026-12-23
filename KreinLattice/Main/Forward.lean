@@ -10,8 +10,9 @@ or ℍ whose space is a Krein space (`final_theorem`).
 
 The class `DimThree` (a point outside every plane), needed for the coordinatization, is
 derived from K3 (`KreinLatticeK3.dimThree`): four atoms of a Solèr sequence never lie in one
-plane. Infinite height and axiom (F) (characteristic ≠ 2) are not needed; 2 ≠ 0 follows
-from the orthomodular law.
+plane. Infinite height and axiom (F) (characteristic ≠ 2) are not needed: the polarity
+theorem is proved without an assumption on the characteristic, and the division ring turns
+out to be ℝ, ℂ or ℍ.
 -/
 
 universe w

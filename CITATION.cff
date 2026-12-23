@@ -24,7 +24,7 @@ abstract: >-
   infinite-dimensional Krein space over the reals, complex numbers or
   quaternions exactly when it has an element p with p ∧ p′ = 0, the
   orthomodular law below p and p′, and a Solèr sequence below p. Includes
-  complete proofs of Holland's coordinatization theorem for polarities,
+  complete proofs of the Birkhoff–von Neumann theorem on polarities,
   Solèr's theorem and the theorem of Amemiya and Araki.
 references:
   - type: article

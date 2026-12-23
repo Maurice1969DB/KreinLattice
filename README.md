@@ -29,7 +29,7 @@ Along the way the following results from the literature are **proved**, not assu
 | Result | Source | Folder |
 |---|---|---|
 | Coordinatization of the projective geometry of atoms (Desargues, the division ring of a line, homogeneous coordinates) | classical | `Lattice/`, `Coord/` |
-| Holland's Theorem 3.6: a polarity gives an involution and a hermitian form, also with isotropic vectors | S. S. Holland, Bull. AMS 32 (1995) | `Holland/` |
+| The Birkhoff–von Neumann theorem on polarities (Holland's Theorem 3.6): a polarity gives an involution and a hermitian form, also with isotropic vectors | S. S. Holland, Bull. AMS 32 (1995) | `Holland/` |
 | Solèr's theorem: an orthomodular space with an orthonormal sequence lives over ℝ, ℂ or ℍ | M. P. Solèr, Comm. Algebra 23 (1995); A. Prestel, Manuscripta Math. 86 (1995) | `Soler/` |
 | Amemiya–Araki: orthomodular definite spaces are complete (over ℝ, ℂ and ℍ) | I. Amemiya, H. Araki, Publ. RIMS 2 (1966) | `Amemiya/` |
 
@@ -64,11 +64,11 @@ checks are in [`KreinLattice/Axioms.lean`](KreinLattice/Axioms.lean).
 
 | Folder | Contents |
 |---|---|
-| `Lattice/` | Relative lattices, ordinary elements (Lemma 1), Krein lattices, the projective geometry of atoms, Desargues, harmonic conjugates, the scalars of a line, the affine space and its vectors. Does not use Mathlib. |
+| `Lattice/` | Relative lattices, ordinary elements (Lemma 2.3), Krein lattices, the projective geometry of atoms, Desargues, harmonic conjugates, the scalars of a line, the affine space and its vectors. Does not use Mathlib. |
 | `Coord/` | The scalars as a Mathlib `DivisionRing`, the vectors as a `Module`, homogeneous coordinates: every element of the lattice becomes a subspace. |
 | `Form/` | Forms and their closed subspaces; Lemmas 5.4 and 5.5 and the Krein structure, for sesquilinear forms over ℝ and ℂ and for hermitian forms over a division ring with involution (`HForm`, which covers ℍ); coordinatizations L ≅ L(E). |
-| `Holland/` | Holland's Theorem 3.6. |
-| `Soler/` | Solèr's theorem: Prestel's proof for the commutative case and Solèr's Lemmas 4–6 for the general case. |
+| `Holland/` | The Birkhoff–von Neumann theorem on polarities, following Holland's Theorem 3.6. |
+| `Soler/` | Solèr's theorem: Prestel's argument when the symmetric scalars are central, and Solèr's Lemmas 4–6, which show that this is always the case. |
 | `Amemiya/` | The Amemiya–Araki theorem. |
 | `Converse/` | An infinite-dimensional Krein space gives a Krein lattice. |
 | `Main/` | The forward direction, isomorphisms of relative lattices, and the main theorem. |

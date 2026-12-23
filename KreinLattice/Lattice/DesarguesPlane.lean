@@ -320,7 +320,7 @@ theorem desargues [AC α] [ThirdAtom α] [DimThree α] {p a₁ a₂ a₃ b₁ b�
 
 Proof: suppose all atoms lie below the plane `π = a ⋎ b ⋎ c`, in particular the atoms
 `a₀, …, a₃` of the Solèr sequence. `a₂ ≰ a₀ ⋎ a₁`, since otherwise `a₂ ≤ a₀ ⋎ a₁ ≤ a₂′` would be
-an isotropic atom below `p` (Lemma 1 (1)). Hence `a₀ ⋎ a₁ ⋎ a₂ = π` (`flat_eq`) and
+an isotropic atom below `p` (Lemma 2.3(1)). Hence `a₀ ⋎ a₁ ⋎ a₂ = π` (`flat_eq`) and
 `a₃ ≤ π ≤ a₃′`, again isotropic. -/
 theorem KreinLatticeK3.dimThree [AC α] (K : KreinLatticeK3 α) : DimThree α where
   outside a b c ha hb hc := by
@@ -330,7 +330,7 @@ theorem KreinLatticeK3.dimThree [AC α] (K : KreinLatticeK3 α) : DimThree α wh
     -- Suppose every atom lies below `π = a ⋎ b ⋎ c`.
     have hπ : ∀ q, IsLatAtom q → q ≼ a ⋎ b ⋎ c := fun q hq ↦
       Classical.byContradiction fun hn ↦ h ⟨q, hq, hn⟩
-    -- The atoms of the Solèr sequence are not isotropic (Lemma 1 (1)).
+    -- The atoms of the Solèr sequence are not isotropic (Lemma 2.3(1)).
     have iso : ∀ n, ¬ K.soler.a n ≼ (K.soler.a n)′ := fun n ↦
       no_isotropic_atom K.toKreinLattice.p_ordinary (K.soler.a_atom n) (K.soler.a_le n)
     have h01 : K.soler.a 0 ≠ K.soler.a 1 := K.soler_distinct (by decide)

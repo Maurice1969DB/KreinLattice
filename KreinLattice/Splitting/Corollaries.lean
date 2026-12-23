@@ -12,8 +12,9 @@ a Hilbert space for `±B`), then:
 
 * `same_sign_rc`, `same_sign_ℍ`: two splitting elements `p, q` for which `P` and `Q` have the
   same sign are related by an automorphism;
-* `separable_rc`, `separable_ℍ`: if moreover every orthogonal family of atoms is countable
-  (`E` is separable), all splitting elements are related, also those of opposite sign.
+* `separable_rc`, `separable_ℍ`: if moreover every orthogonal family of atoms below a
+  splitting element is countable (as when `E` is separable), all splitting elements are
+  related, also those of opposite sign.
 
 What remains to be proved for each scalar field is Bessel's inequality (`bessel_rc`,
 `bessel_ℍ`) and the effect of the signs on intersections; the counting is done in

@@ -6,7 +6,7 @@ import KreinLattice.Lattice.Basic
 The structure `KreinLattice` bundles an element `p` of a relative lattice with
 (K1) `p ⋏ p′ = 0` and (K2) the orthomodular law below `p` and below `p′`. Axiom (K3), a Solèr
 sequence below `p`, needs harmonic conjugates and is added in `KreinLatticeK3`
-(`KreinLattice.Lattice.SolerSeq`). K1 and K2 alone are the hypotheses of Corollary 2.
+(`KreinLattice.Lattice.SolerSeq`). K1 and K2 alone are the hypotheses of Corollary 5.7.
 
 ## Main results
 
