@@ -1,0 +1,106 @@
+# KreinLattice
+
+A Lean 4 / Mathlib formalization of the paper
+
+> M. P. van Loon, *A lattice characterization of Krein spaces*.
+
+The paper characterizes the lattices of closed subspaces of Krein spaces among lattices with
+an involution x ↦ x′ in which an element may meet its own complement (x ⋏ x′ ≠ 0,
+"isotropic" elements). The formalization checks both directions of the main theorem and the
+results on splitting elements, with no assumptions beyond Lean's standard axioms.
+
+## Main theorem
+
+Let α be a complete lattice with an order-reversing involution x ↦ x′ (a *relative
+lattice*). The following are equivalent:
+
+1. α is a **Krein lattice**: it is atomistic with the covering law (A), every line contains a
+   third atom (I), and there is an element p with
+   (K1) p ⋏ p′ = 0, (K2) the orthomodular law below p and below p′, and
+   (K3) a Solèr sequence below p;
+2. α is isomorphic, as a relative lattice, to the lattice of closed subspaces (M′′ = M) of an
+   infinite-dimensional Krein space over ℝ, ℂ or the quaternions ℍ.
+
+Lean: `KreinLattice.krein_theorem` in
+[`KreinLattice/Main/Theorem.lean`](KreinLattice/Main/Theorem.lean).
+
+Along the way the following results from the literature are **proved**, not assumed:
+
+| Result | Source | Folder |
+|---|---|---|
+| Coordinatization of the projective geometry of atoms (Desargues, the division ring of a line, homogeneous coordinates) | classical | `Lattice/`, `Coord/` |
+| Holland's Theorem 3.6: a polarity gives an involution and a hermitian form, also with isotropic vectors | S. S. Holland, Bull. AMS 32 (1995) | `Holland/` |
+| Solèr's theorem: an orthomodular space with an orthonormal sequence lives over ℝ, ℂ or ℍ | M. P. Solèr, Comm. Algebra 23 (1995); A. Prestel, Manuscripta Math. 86 (1995) | `Soler/` |
+| Amemiya–Araki: orthomodular definite spaces are complete (over ℝ, ℂ and ℍ) | I. Amemiya, H. Araki, Publ. RIMS 2 (1966) | `Amemiya/` |
+
+## Splitting elements (Section 6 of the paper)
+
+An element p with (K1)–(K3) is *splitting*; in vectors it is a fundamental decomposition
+E = P ⊕ P^⊥ into two definite parts. Over ℝ, ℂ and ℍ:
+
+* **Proposition.** There is a lattice automorphism g with g(p) = q if and only if
+  κ(p) = κ(q) and κ(p′) = κ(q′), where κ(x) is the cardinality of a maximal orthogonal
+  family of atoms below x. Lean: `HForm.connected_iff`, `HForm.connected_iff_ℍ`.
+* **Corollary.** If the form is indefinite, splitting elements whose subspaces have the same
+  sign are related by an automorphism (`HForm.same_sign_rc`, `HForm.same_sign_ℍ`); if every
+  orthogonal family of atoms below a splitting element is countable (as when the space is
+  separable), all splitting elements are related
+  (`HForm.separable_rc`, `HForm.separable_ℍ`).
+* **Example.** In an infinite-dimensional Hilbert space, p = 1 and q = v^⊥ are both
+  splitting but not related (`HForm.hilbert_example`, over ℝ and ℂ).
+
+All in [`KreinLattice/Splitting/`](KreinLattice/Splitting/).
+
+## Axioms
+
+`#print axioms` for each theorem above gives only
+
+    [propext, Classical.choice, Quot.sound]
+
+the standard axioms of Lean and Mathlib. There is no `sorry` and no custom `axiom`. The
+checks are in [`KreinLattice/Axioms.lean`](KreinLattice/Axioms.lean).
+
+## Layout
+
+| Folder | Contents |
+|---|---|
+| `Lattice/` | Relative lattices, ordinary elements (Lemma 1), Krein lattices, the projective geometry of atoms, Desargues, harmonic conjugates, the scalars of a line, the affine space and its vectors. Does not use Mathlib. |
+| `Coord/` | The scalars as a Mathlib `DivisionRing`, the vectors as a `Module`, homogeneous coordinates: every element of the lattice becomes a subspace. |
+| `Form/` | Forms and their closed subspaces; Lemmas 5.4 and 5.5 and the Krein structure, for sesquilinear forms over ℝ and ℂ and for hermitian forms over a division ring with involution (`HForm`, which covers ℍ); coordinatizations L ≅ L(E). |
+| `Holland/` | Holland's Theorem 3.6. |
+| `Soler/` | Solèr's theorem: Prestel's proof for the commutative case and Solèr's Lemmas 4–6 for the general case. |
+| `Amemiya/` | The Amemiya–Araki theorem. |
+| `Converse/` | An infinite-dimensional Krein space gives a Krein lattice. |
+| `Main/` | The forward direction, isomorphisms of relative lattices, and the main theorem. |
+| `Splitting/` | Splitting elements. |
+
+## Building
+
+Requires [elan](https://github.com/leanprover/elan). The Lean and Mathlib versions are pinned
+in `lean-toolchain` and `lake-manifest.json`.
+
+```
+lake exe cache get    # download prebuilt Mathlib
+lake build
+```
+
+## Reading the definitions
+
+The verification guarantees that the formal statements follow from the formal definitions.
+Whether the definitions match the paper is a matter of reading them. The relevant ones:
+
+* `RelLattice`, `AC` ([`Lattice/Basic.lean`](KreinLattice/Lattice/Basic.lean)) and
+  `ThirdAtom` ([`Lattice/ProjGeom.lean`](KreinLattice/Lattice/ProjGeom.lean)): the
+  involution, (A) and (I);
+* `KreinLattice` ([`Lattice/KreinLattice.lean`](KreinLattice/Lattice/KreinLattice.lean)) and
+  `SolerSeq`, `KreinLatticeK3` ([`Lattice/SolerSeq.lean`](KreinLattice/Lattice/SolerSeq.lean)):
+  (K1)–(K3);
+* `HForm`, `HForm.relLattice` ([`Form/HForm.lean`](KreinLattice/Form/HForm.lean)): hermitian
+  forms and their lattice of closed subspaces;
+* `KreinModelRC`, `KreinModelℍ` ([`Main/Theorem.lean`](KreinLattice/Main/Theorem.lean)):
+  what "Krein space" means in the main theorem.
+
+## License and citation
+
+The code is licensed under the Apache License 2.0 (see [`LICENSE`](LICENSE)).
+To cite it, see [`CITATION.cff`](CITATION.cff).

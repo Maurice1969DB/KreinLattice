@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it as below."
+title: "KreinLattice: a Lean 4 formalization of a lattice characterization of Krein spaces"
+type: software
+authors:
+  - family-names: "van Loon"
+    given-names: "M. P."
+version: "1.0.0"
+license: Apache-2.0
+repository-code: "https://github.com/Maurice1969DB/KreinLattice"
+keywords:
+  - Lean 4
+  - Mathlib
+  - Krein space
+  - orthomodular lattice
+  - Solèr's theorem
+  - formal verification
+abstract: >-
+  Lean 4 / Mathlib formalization of the theorem that a complete atomistic
+  lattice with an order-reversing involution, the covering law and a third
+  atom on every line is the lattice of closed subspaces of an
+  infinite-dimensional Krein space over the reals, complex numbers or
+  quaternions exactly when it has an element p with p ∧ p′ = 0, the
+  orthomodular law below p and p′, and a Solèr sequence below p. Includes
+  complete proofs of Holland's coordinatization theorem for polarities,
+  Solèr's theorem and the theorem of Amemiya and Araki.
+references:
+  - type: article
+    title: "A lattice characterization of Krein spaces"
+    authors:
+      - family-names: "van Loon"
+        given-names: "M. P."
+    identifiers:
+      - type: doi
+        value: "10.5281/zenodo.25495677"
+        description: "Preprint (all versions) on Zenodo"
