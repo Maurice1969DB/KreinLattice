@@ -71,7 +71,8 @@ on one line below p, the scalars are commutative with trivial involution, and co
 (`symmetry_theorem_comm`); then −1 is not a sum of squares (`symmetry_formally_real`).
 Minkowski space is an example (`minkowski_example`). The scalars need not be ℝ.
 
-**(K3) as a symmetry condition** (`soler_iff_symSeq`, `krein_theorem_sym`). Given (A), (I),
+**(K3) as a symmetry condition** (`soler_iff_symSeq`, `krein_theorem_sym`; Remark 3.5 of the
+paper). Given (A), (I),
 (K1) and (K2), a Solèr sequence below p exists if and only if there are mutually orthogonal
 atoms a₀, a₁, … ≤ p and, for every n, an automorphism that maps aₙ to aₙ₊₁ and fixes every atom
 orthogonal to the line aₙ ⋎ aₙ₊₁. So the main theorem holds with this condition in place of

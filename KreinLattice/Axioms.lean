@@ -28,6 +28,6 @@ Each theorem of the paper that is formalized here depends only on the standard a
 #print axioms KreinLattice.symmetry_formally_real
 #print axioms KreinLattice.minkowski_example
 
--- (K3) as a symmetry condition (not in the paper).
+-- (K3) as a symmetry condition (Remark 3.5 of the paper).
 #print axioms KreinLattice.soler_iff_symSeq
 #print axioms KreinLattice.krein_theorem_sym
