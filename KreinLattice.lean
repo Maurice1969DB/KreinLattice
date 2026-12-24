@@ -83,4 +83,13 @@ import KreinLattice.Splitting.Theorem
 import KreinLattice.Splitting.Quaternion
 import KreinLattice.Splitting.Dimension
 import KreinLattice.Splitting.Corollaries
+import KreinLattice.Symmetry.Defs
+import KreinLattice.Symmetry.Coordinates
+import KreinLattice.Symmetry.Collineation
+import KreinLattice.Symmetry.Split
+import KreinLattice.Symmetry.Commute
+import KreinLattice.Symmetry.Forward
+import KreinLattice.Symmetry.Converse
+import KreinLattice.Symmetry.Theorem
+import KreinLattice.Symmetry.Example
 import KreinLattice.Axioms

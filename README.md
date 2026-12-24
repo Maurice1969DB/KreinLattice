@@ -53,6 +53,26 @@ E = P ⊕ P^⊥ into two definite parts. Over ℝ, ℂ and ℍ:
 
 All in [`KreinLattice/Splitting/`](KreinLattice/Splitting/).
 
+## Finite height: symmetry instead of (K3) (not in the paper)
+
+Solèr's theorem needs an infinite sequence. In finite height, symmetry below p can take over
+part of its role. Let the lattice satisfy (A) and (I), have finite height, and contain four
+mutually orthogonal non-isotropic atoms. The conditions on p are:
+
+* (K) there are no isotropic atoms below p or below p′, and at least two atoms below p;
+* (T) on every line below p, the automorphisms that fix all atoms orthogonal to the line act
+  transitively;
+* (M) some atom a ≤ p is joined to every atom below p′ by a line with an isotropic atom.
+
+**Theorem** (`symmetry_theorem`). These hold if and only if the lattice is the subspace lattice
+of a space with an orthogonal basis of vectors of length 1 (spanning p) and −1, over a division
+ring in which every 1 + xx* is some yy* with y ≠ 0. If moreover commuting automorphisms suffice
+on one line below p, the scalars are commutative with trivial involution, and conversely
+(`symmetry_theorem_comm`); then −1 is not a sum of squares (`symmetry_formally_real`).
+Minkowski space is an example (`minkowski_example`). The scalars need not be ℝ.
+
+All in [`KreinLattice/Symmetry/`](KreinLattice/Symmetry/).
+
 ## Axioms
 
 `#print axioms` for each theorem above gives only
@@ -75,6 +95,7 @@ checks are in [`KreinLattice/Axioms.lean`](KreinLattice/Axioms.lean).
 | `Converse/` | An infinite-dimensional Krein space gives a Krein lattice. |
 | `Main/` | The forward direction, isomorphisms of relative lattices, and the main theorem. |
 | `Splitting/` | Splitting elements. |
+| `Symmetry/` | Finite height: symmetry below p instead of (K3). |
 
 ## Building
 
@@ -120,8 +141,9 @@ allow it and there is no need to ask. Some starting points:
      element have the same cardinality (now contained in `Splitting/Dimension.lean`).
   3. That separability of the space implies the countability hypothesis of
      `HForm.separable_rc` and `HForm.separable_ℍ`.
-  4. The coordinatization lemma under its weaker hypothesis (four orthogonal non-isotropic
-     atoms instead of K1–K3), and `HForm.hilbert_example` over ℍ.
+  4. `HForm.hilbert_example` over ℍ. (The coordinatization lemma under its weaker hypothesis,
+     four orthogonal non-isotropic atoms instead of K1–K3, is now `coordinates_unit` together
+     with `FourOrth.dimThree` in `Symmetry/`.)
 
 ## License and citation
 
