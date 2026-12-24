@@ -71,6 +71,17 @@ on one line below p, the scalars are commutative with trivial involution, and co
 (`symmetry_theorem_comm`); then −1 is not a sum of squares (`symmetry_formally_real`).
 Minkowski space is an example (`minkowski_example`). The scalars need not be ℝ.
 
+**(K3) as a symmetry condition** (`soler_iff_symSeq`, `krein_theorem_sym`). Given (A), (I),
+(K1) and (K2), a Solèr sequence below p exists if and only if there are mutually orthogonal
+atoms a₀, a₁, … ≤ p and, for every n, an automorphism that maps aₙ to aₙ₊₁ and fixes every atom
+orthogonal to the line aₙ ⋎ aₙ₊₁. So the main theorem holds with this condition in place of
+(K3). For orthomodular lattices, conditions of this kind are known: Holland's ample unitary
+group (1995) and the plane transitivity of Aerts and Van Steirteghem (2000).
+
+For the case without isotropic atoms (p = 1), the finite-height theorem is due to Korbelář,
+Paseka and Vetterlein, *Characterisation of quadratic spaces over the Hilbert field by means of
+the orthogonality relation*, J. Geom. (2025), arXiv:2504.19563.
+
 All in [`KreinLattice/Symmetry/`](KreinLattice/Symmetry/).
 
 ## Axioms
