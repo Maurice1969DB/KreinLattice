@@ -62,7 +62,7 @@ Each theorem of the paper that is formalized here depends only on the standard a
 
 -- Dynamics: motions of a finite-dimensional space with a hermitian form (not in the paper),
 -- and, from `isCompl_iff_bounded` on, positive elements with (K1) and (K2) and the operator C
--- (Remark 6.8 of the paper, over ℝ and ℂ; `formJ_eq_cosh` is not in the paper).
+-- (Proposition 6.8 of the paper, over ℝ and ℂ; `formJ_eq_cosh` is not in the paper).
 #print axioms KreinLattice.Dynamics.fixes_splitting_or_isotropic
 #print axioms KreinLattice.Dynamics.trichotomy
 #print axioms KreinLattice.Dynamics.one_le_coshHalf

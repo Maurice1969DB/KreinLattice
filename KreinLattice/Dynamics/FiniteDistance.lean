@@ -19,7 +19,7 @@ associated Hilbert space. Let `L` be a closed (`L′′ = L`) positive subspace.
 
 (`isCompl_iff_bounded`). The right-hand side says that `L` is *uniformly* positive.
 
-This file proves Remark 6.8 of the paper over `ℝ` and `ℂ`: the equivalence of (a) K2, (b)
+This file proves Proposition 6.8 of the paper over `ℝ` and `ℂ`: the equivalence of (a) K2, (b)
 `L + L′ = E` and (c) the bound (`isCompl_iff_bounded`, `oml_iff_bounded`), and the statements
 about the operator `C` (`cOp_bounded`, `cOp_hilbert`, `oml_iff_cOp`). The quaternions, the
 sentence on splitting elements and the comparison with the literature are in the paper only.
