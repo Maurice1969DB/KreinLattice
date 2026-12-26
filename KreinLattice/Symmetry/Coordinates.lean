@@ -70,4 +70,22 @@ theorem coordinates_unit {α : Type w} [RelLattice α] [AC α] [ThirdAtom α] [D
   obtain ⟨s, B, hN, hP, h1⟩ := HForm.PointSystem.holland_36_unit I hu
   exact ⟨_, _, s, _, _, _, B, U.hcoordinatization B hP, u, hN, eu.symm, h1⟩
 
+/-- **Lemma 5.3 of the paper (coordinatization), with the hypothesis as stated there.** A
+relative lattice with (A) and (I) that contains four mutually orthogonal non-isotropic atoms is
+the lattice of closed subspaces of a non-degenerate hermitian space over a division ring with
+involution. The four atoms give dimension at least 4 (`FourOrth.dimThree`); the first of them
+is the non-isotropic point that `coordinates_unit` needs. -/
+theorem coordinatization_of_fourOrth {α : Type w} [RelLattice α] [AC α] [ThirdAtom α]
+    (h : FourOrth α) :
+    ∃ (D : Type w) (_ : DivisionRing D) (_ : StarRing D) (E : Type w) (_ : AddCommGroup E)
+      (_ : Module D E) (B : HForm D E),
+      B.NonDegenerate ∧ Nonempty (HForm.Coordinatization α B) := by
+  -- step 1: the four atoms do not lie in one plane
+  have _ : DimThree α := h.dimThree
+  -- step 2: take the first atom as the non-isotropic point
+  obtain ⟨a, ha, hiso, -⟩ := h
+  -- step 3: coordinates with a unit vector on that atom; we forget the unit vector
+  obtain ⟨D, iD, iS, E, iA, iM, B, c, -, hN, -, -⟩ := coordinates_unit (ha 0) (hiso 0)
+  exact ⟨D, iD, iS, E, iA, iM, B, hN, ⟨c⟩⟩
+
 end KreinLattice

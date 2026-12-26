@@ -189,8 +189,9 @@ allow it and there is no need to ask. Some starting points:
   3. That separability of the space implies the countability hypothesis of
      `HForm.separable_rc` and `HForm.separable_ℍ`.
   4. `HForm.hilbert_example` over ℍ. (The coordinatization lemma under its weaker hypothesis,
-     four orthogonal non-isotropic atoms instead of K1–K3, is now `coordinates_unit` together
-     with `FourOrth.dimThree` in `Symmetry/`.)
+     four orthogonal non-isotropic atoms instead of K1–K3, is
+     `coordinatization_of_fourOrth` in `Symmetry/Coordinates.lean`: Lemma 5.3 of the paper as
+     stated.)
 
 ## License and citation
 

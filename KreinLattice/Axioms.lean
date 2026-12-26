@@ -40,6 +40,8 @@ Each theorem of the paper that is formalized here depends only on the standard a
 #print axioms KreinLattice.minkowski_example
 
 -- (K3) as a symmetry condition (Remark 3.5 of the paper).
+-- Lemma 5.3 of the paper with its hypothesis as stated (four orthogonal non-isotropic atoms).
+#print axioms KreinLattice.coordinatization_of_fourOrth
 #print axioms KreinLattice.soler_iff_symSeq
 #print axioms KreinLattice.krein_theorem_sym
 
