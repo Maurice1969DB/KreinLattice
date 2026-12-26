@@ -53,6 +53,23 @@ E = P ⊕ P^⊥ into two definite parts. Over ℝ, ℂ and ℍ:
 
 All in [`KreinLattice/Splitting/`](KreinLattice/Splitting/).
 
+## Positive elements with (K1) and (K2), and the operator C
+
+Remark 6.8 of the paper (added after version 6 of the preprint), over ℝ and ℂ. Let
+`E = P ⊕ P′` be a Krein space and `L` a closed subspace on which the form is positive
+definite, with the form negative definite on `L′`. Then the following are equivalent:
+
+* the orthomodular law holds below `L` and below `L′`, that is, (K2);
+* `L + L′ = E`;
+* `⟪a, a⟫_J ≤ c · B(a, a)` on `L` for some constant `c` (`L` is uniformly positive).
+
+(`isCompl_iff_bounded`, `oml_iff_bounded`.) In that case the operator `C` that is `+1` on `L`
+and `−1` on `L′` is bounded (`cOp_bounded`), and `B(C x, y)` makes `E` a Hilbert space
+(`cOp_hilbert`); (K2) is equivalent to the existence of this bounded operator (`oml_iff_cOp`).
+The case of the quaternions and the comparison with the literature on `C`-symmetries are in the
+paper only. In
+[`Dynamics/FiniteDistance.lean`](KreinLattice/Dynamics/FiniteDistance.lean).
+
 ## Finite height: symmetry instead of (K3) (not in the paper)
 
 Solèr's theorem needs an infinite sequence. In finite height, symmetry below p can take over
@@ -85,6 +102,23 @@ the orthogonality relation*, J. Geom. (2025), arXiv:2504.19563.
 
 All in [`KreinLattice/Symmetry/`](KreinLattice/Symmetry/).
 
+## The covering law from a weaker axiom (not in the paper)
+
+Axiom (A) asks for atomisticity and the covering law. Given (I), (K1) and (K2), the covering
+law may be replaced by a condition on lines only (`LineMeet`): for every atom a and every two
+distinct atoms b, c, some atom below the line b ⋎ c is orthogonal to a. In words, every line
+meets every hyperplane a′.
+
+* `ac_of_lineMeet`: an atomistic lattice with `LineMeet`, (I), (K1) and (K2) satisfies the
+  covering law. (K3) is not needed.
+* `lineMeet_of_ac`: the covering law implies `LineMeet`.
+* `krein_theorem_lineMeet`: the main theorem with `LineMeet` in place of the covering law.
+
+The proof does not use coordinates. Its central step (`on_fiber`) shows that every atom below
+neither p nor p′ lies on a line through an atom below p and an atom below p′: the lattice form
+of K = P ⊕ P′. In [`Lattice/LineMeet.lean`](KreinLattice/Lattice/LineMeet.lean) and
+[`Main/LineMeet.lean`](KreinLattice/Main/LineMeet.lean).
+
 ## Axioms
 
 `#print axioms` for each theorem above gives only
@@ -98,13 +132,14 @@ checks are in [`KreinLattice/Axioms.lean`](KreinLattice/Axioms.lean).
 
 | Folder | Contents |
 |---|---|
-| `Lattice/` | Relative lattices, ordinary elements (Lemma 2.3), Krein lattices, the projective geometry of atoms, Desargues, harmonic conjugates, the scalars of a line, the affine space and its vectors. Does not use Mathlib. |
+| `Lattice/` | Relative lattices, ordinary elements (Lemma 2.3), Krein lattices, the projective geometry of atoms, the covering law from a weaker axiom (`LineMeet`), Desargues, harmonic conjugates, the scalars of a line, the affine space and its vectors. Does not use Mathlib. |
 | `Coord/` | The scalars as a Mathlib `DivisionRing`, the vectors as a `Module`, homogeneous coordinates: every element of the lattice becomes a subspace. |
 | `Form/` | Forms and their closed subspaces; Lemmas 5.4 and 5.5 and the Krein structure, for sesquilinear forms over ℝ and ℂ and for hermitian forms over a division ring with involution (`HForm`, which covers ℍ); coordinatizations L ≅ L(E). |
 | `Holland/` | The Birkhoff–von Neumann theorem on polarities, following Holland's Theorem 3.6. |
-| `Soler/` | Solèr's theorem: Prestel's argument when the symmetric scalars are central, and Solèr's Lemmas 4–6, which show that this is always the case. |
+| `Soler/` | Solèr's theorem: Prestel's argument when the symmetric scalars are central, and Solèr's Lemmas 4–6, which show that this is always the case. `Short.lean` gives a second, shorter proof of that last step. |
 | `Amemiya/` | The Amemiya–Araki theorem. |
-| `Converse/` | An infinite-dimensional Krein space gives a Krein lattice. |
+| `Converse/` | An infinite-dimensional Krein space gives a Krein lattice. `Reduction.lean` (with `Lattice/Reduction.lean`; not in the paper): for `n ≤ n′` the interval `[n, n′]` is again a lattice with `′`, and over `ℝ` and `ℂ` it is orthomodular exactly when `n` is a maximal isotropic element (`reduction_rc`). `ReductionQuotient.lean`: over any division ring the interval is the lattice of the quotient `N′ / N` with the induced form (`intervalIso`). `ReductionKrein.lean`: over `ℝ` and `ℂ` that quotient is again a Krein space (`reduction_krein`). `ReductionQuat.lean`: the same over `ℍ` (`reduction_ℍ`, `reduction_krein_ℍ`). |
+| `Dynamics/` | Not in the paper, except `FiniteDistance.lean` (Remark 6.8, over ℝ and ℂ). `Trichotomy.lean`: a linear map `U` that preserves a non-degenerate hermitian form on a finite-dimensional complex space either fixes a splitting element (`E = P ⊕ P′`, `P` positive, `P′` negative, both mapped to themselves) or fixes an isotropic atom (`fixes_splitting_or_isotropic`). If two orthogonal isotropic vectors are always proportional (one negative or one positive direction), exactly one of three cases holds: `U` fixes a splitting element, or it does not and fixes exactly one isotropic atom, or it does not and fixes exactly two (`trichotomy`). `Distance.lean`: with one positive direction the positive atoms are the splitting atoms; `splitDist B x y = 2 arcosh (|B(x, y)| / √(B(x, x) B(y, y)))` is a distance between them: reversed Cauchy–Schwarz (`one_le_coshHalf`), zero iff the atoms are equal (`splitDist_eq_zero_iff`), triangle inequality (`splitDist_triangle`), preserved by motions (`splitDist_isometry`). `CrossRatio.lean`: the example `ℂ²` with the form `x₁* y₁ − x₂* y₂`; the cross ratio of two splitting atoms and their complements is `(p, q; p′, q′) = 1 / cosh²(d/2)` (`crossRatio_eq_coshHalf`), in coordinates `(1 − |z₁|²)(1 − |z₂|²) / |1 − z₁* z₂|²` (`crossRatio_disc`). `Coupling.lean`: for `H = (1 g; −g −1)` with `0 ≤ g < 1` the fixed splitting atom lies at distance `d` from `ℂ (1, 0)` with `tanh d = g` (`tanh_splitDist_fixedVec`); with `g = tanh 2r` the eigenvector is `(cosh r, −sinh r)` and `d = 2r` (`ham_bogVec`, `splitDist_bogVec`). `FiniteDistance.lean`: in a Krein space `E = P ⊕ P′`, a closed positive subspace `L` satisfies `L + L′ = E` iff `⟪a, a⟫_J ≤ C · B(a, a)` on `L` for some `C` (`isCompl_iff_bounded`); over `ℂ`, `⟪a, a⟫_J = cosh d · B(a, a)` with `d` the distance between `ℂ a` and the atom of its component in `P` (`formJ_eq_cosh`). So `L` is complemented iff it lies at finite distance from `P`. If moreover `L′` is negative, the orthomodular law holds below `L` and below `L′` iff that bound holds (`oml_iff_bounded`): splitting is the same as finite distance. The C-operator of `L` (`+1` on `L`, `−1` on `L′`) is then bounded (`cOp_bounded`), its inner product makes the space a Hilbert space (`cOp_hilbert`), and K2 is equivalent to the existence of this bounded operator (`oml_iff_cOp`). |
 | `Main/` | The forward direction, isomorphisms of relative lattices, and the main theorem. |
 | `Splitting/` | Splitting elements. |
 | `Symmetry/` | Finite height: symmetry below p instead of (K3). |
