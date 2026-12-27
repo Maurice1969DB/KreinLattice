@@ -103,6 +103,32 @@ theorem krein_std_ℍ (hN : B.NonDegenerate) (hK : B.KreinWithJ) :
     exact ⟨⊥, by rw [hBot]; exact isCompl_bot_top, hbd _, hbc _,
       by rw [hBot]; exact hdT, by rw [hBot]; exact hvT⟩
 
+/-- **Definition 4.2 of the paper gives the formulation with `J`, over `ℍ`.** If `E = P ⊕ P′`
+with `P` positive definite and complete and `P′` negative definite and complete, then `E` has
+the Krein structure `KreinWithJ`: the associated Hilbert space of Section 4 of the paper. This
+is the converse of `krein_std_ℍ`. -/
+theorem kreinWithJ_of_std_ℍ {P : Submodule ℍ E} (hC : IsCompl P (B.perp P))
+    (hdP : B.DefiniteWith P 1) (hvP : B.Complete P 1)
+    (hdQ : B.DefiniteWith (B.perp P) (-1)) (hvQ : B.Complete (B.perp P) (-1)) :
+    B.KreinWithJ := by
+  -- The two signs are `+1` on `P` and `-1` on `P′`.
+  have h1 : (1 : ℝ) = 1 ∨ (1 : ℝ) = -1 := Or.inl rfl
+  have h2 : (-1 : ℝ) = 1 ∨ (-1 : ℝ) = -1 := Or.inr rfl
+  -- The `J`-inner product is positive definite and complete.
+  obtain ⟨hd, hv⟩ := B.formJ_hilbert hC h1 hdP hvP hdQ hvQ
+  -- `M′ = (JM)^⊥` and `M′′ = M^⊥⊥` hold for any choice of signs.
+  exact ⟨P, hC, 1, -1, h1, h2, hdP, hvP, hdQ, hvQ, hd, hv,
+    B.perp_eq_map hC h1 h2, B.closed_eq hC h1 h2⟩
+
+/-- **Over `ℍ` the formulation with `J` is equivalent to Definition 4.2 of the paper.** For a
+non-degenerate form, `KreinWithJ` holds exactly when `E = P ⊕ P′` with `P` positive definite
+and complete and `P′` negative definite and complete. -/
+theorem kreinWithJ_iff_std_ℍ (hN : B.NonDegenerate) :
+    B.KreinWithJ ↔ ∃ (P : Submodule ℍ E) (_ : IsCompl P (B.perp P)),
+      B.DefiniteWith P 1 ∧ B.Complete P 1 ∧
+      B.DefiniteWith (B.perp P) (-1) ∧ B.Complete (B.perp P) (-1) :=
+  ⟨B.krein_std_ℍ hN, fun ⟨_, hC, hdP, hvP, hdQ, hvQ⟩ ↦ B.kreinWithJ_of_std_ℍ hC hdP hvP hdQ hvQ⟩
+
 /-! ### The Hilbert space of `J` and the subspace `M = N′ ∩ N^⊥` -/
 
 section Core

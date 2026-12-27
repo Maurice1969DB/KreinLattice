@@ -192,17 +192,12 @@ allow it and there is no need to ask. Some starting points:
   1. Is there a weaker lattice condition than (K3) that still identifies the division ring?
   2. The lattice of a Krein space with isotropic vectors is not orthomodular, so Gleason's
      theorem does not apply. Which functions on it play the role of measures?
-  3. Describe the automorphisms of a Krein lattice; one expects them to be unitary or
-     antiunitary up to a sign of the form.
 * **Not yet formalized.**
-  1. Over ℍ, that a Krein space in the form used over ℝ and ℂ (`Form.KreinSpaceStd`) satisfies
-     `HForm.KreinWithJ`, as a separate statement. The other direction is `HForm.krein_std_ℍ` in
-     `Converse/ReductionQuat.lean`.
-  2. A standalone theorem that all maximal orthogonal families of atoms below a splitting
+  1. A standalone theorem that all maximal orthogonal families of atoms below a splitting
      element have the same cardinality (now contained in `Splitting/Dimension.lean`).
-  3. That separability of the space implies the countability hypothesis of
+  2. That separability of the space implies the countability hypothesis of
      `HForm.separable_rc` and `HForm.separable_ℍ`.
-  4. `HForm.hilbert_example` over ℍ. (The coordinatization lemma under its weaker hypothesis,
+  3. `HForm.hilbert_example` over ℍ. (The coordinatization lemma under its weaker hypothesis,
      four orthogonal non-isotropic atoms instead of K1–K3, is
      `coordinatization_of_fourOrth` in `Symmetry/Coordinates.lean`: Lemma 5.3 of the paper as
      stated.)

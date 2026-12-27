@@ -34,6 +34,9 @@ Each theorem of the paper that is formalized here depends only on the standard a
 #print axioms KreinLattice.sharp_sharp
 -- Over ℍ the Krein structure with J gives Definition 4.2 of the paper.
 #print axioms KreinLattice.HForm.krein_std_ℍ
+-- ... and conversely: over ℍ the two formulations are equivalent.
+#print axioms KreinLattice.HForm.kreinWithJ_of_std_ℍ
+#print axioms KreinLattice.HForm.kreinWithJ_iff_std_ℍ
 -- The dimension κ is well defined (Section 6 of the paper).
 #print axioms KreinLattice.HForm.fam_eq
 -- Corollary 5.8 of the paper.
