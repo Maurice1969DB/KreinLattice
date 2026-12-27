@@ -25,7 +25,8 @@ What has to be proved is that the rules do not force too much. For this we give 
 `rank` (the size of its name). The rules never make `w` orthogonal to a point of rank `0`, such
 as `x`, and among the points of rank at most that of `sep a b` only `a` is orthogonal to it.
 
-The construction is infinite. Whether there is a finite example is not settled here.
+The construction is infinite. There is no finite example: see `lineExchange_of_finite` in
+`Points/Finite.lean`.
 -/
 
 namespace KreinLattice

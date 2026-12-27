@@ -110,4 +110,5 @@ import KreinLattice.Symmetry.Example
 import KreinLattice.Symmetry.Sequence
 import KreinLattice.Points.Counterexample
 import KreinLattice.Points.Exchange
+import KreinLattice.Points.Finite
 import KreinLattice.Axioms
