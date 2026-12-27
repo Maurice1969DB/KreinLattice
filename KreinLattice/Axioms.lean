@@ -18,6 +18,7 @@ import KreinLattice.Symmetry.Sequence
 import KreinLattice.Points.Counterexample
 import KreinLattice.Points.Exchange
 import KreinLattice.Points.Finite
+import KreinLattice.Points.Split
 
 /-!
 # Axiom check
@@ -106,3 +107,5 @@ Each theorem of the paper that is formalized here depends only on the standard a
 #print axioms KreinLattice.Points.exists_not_lineExchange
 #print axioms KreinLattice.Points.lineExchange_of_finite
 #print axioms KreinLattice.Points.exchange_iff_of_finite
+#print axioms KreinLattice.Points.lineExchange_of_split
+#print axioms KreinLattice.Points.exchange_of_orthomodular

@@ -26,7 +26,8 @@ What has to be proved is that the rules do not force too much. For this we give 
 as `x`, and among the points of rank at most that of `sep a b` only `a` is orthogonal to it.
 
 The construction is infinite. There is no finite example: see `lineExchange_of_finite` in
-`Points/Finite.lean`.
+`Points/Finite.lean`. Nor is there an example with a splitting element as in a Krein lattice: see
+`lineExchange_of_split` in `Points/Split.lean`.
 -/
 
 namespace KreinLattice
