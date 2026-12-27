@@ -1,5 +1,6 @@
 import KreinLattice.Main.Theorem
 import KreinLattice.Main.Hilbert
+import KreinLattice.Main.Example
 import KreinLattice.Main.LineMeet
 import KreinLattice.Splitting.Corollaries
 import KreinLattice.Soler.Short
@@ -26,6 +27,9 @@ Each theorem of the paper that is formalized here depends only on the standard a
 #print axioms KreinLattice.krein_theorem
 -- Corollary 5.8 of the paper.
 #print axioms KreinLattice.krein_iff_hilbert
+-- The models exist: a Krein lattice with an isotropic atom (ℓ² with a reflection).
+#print axioms KreinLattice.kreinModel_of_symmetry
+#print axioms KreinLattice.exists_kreinLattice
 
 -- Section 6: splitting elements (Proposition, Corollary, Example).
 #print axioms KreinLattice.HForm.connected_iff
