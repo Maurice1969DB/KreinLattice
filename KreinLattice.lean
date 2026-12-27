@@ -108,4 +108,5 @@ import KreinLattice.Symmetry.Converse
 import KreinLattice.Symmetry.Theorem
 import KreinLattice.Symmetry.Example
 import KreinLattice.Symmetry.Sequence
+import KreinLattice.Points.Exchange
 import KreinLattice.Axioms
