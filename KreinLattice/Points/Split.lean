@@ -3,7 +3,8 @@ import KreinLattice.Points.Finite
 /-!
 # A splitting element makes the exchange rule for lines automatic
 
-This file is not part of the paper. `Points/Counterexample.lean` shows that, for infinitely many
+Section 8 of the paper states the result of this file for lattices, without proof.
+`Points/Counterexample.lean` shows that, for infinitely many
 points, the exchange rule for lines does not follow from `PointsClosed` and `MeetsHyperplanes`.
 Here we show that it does follow as soon as there is a closed set `P` as in the definition of a
 Krein lattice: `P` and `P⊥` have no point in common (K1), and the orthomodular law holds below

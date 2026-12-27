@@ -7,7 +7,7 @@ import KreinLattice.Lattice.LineMeet
 In `krein_theorem`, axiom (A) asks for atomisticity and the covering law. By
 `ac_of_lineMeet`, the covering law may be replaced by the condition `LineMeet` on lines:
 every line meets every hyperplane `a′`. The covering law then follows from (I), (K1) and (K2).
-Not in the paper.
+Section 8 of the paper states this without proof.
 -/
 
 universe w

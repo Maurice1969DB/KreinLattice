@@ -11,7 +11,7 @@ replaced by a weaker condition on lines only:
   `b ⋎ c` is orthogonal to `a` ("every line meets every hyperplane `a′`").
 
 The covering law implies `LineMeet` (`lineMeet_of_ac`), and conversely an atomistic lattice with
-`LineMeet`, (I), (K1) and (K2) satisfies the covering law (`ac_of_lineMeet`). Not in the paper.
+`LineMeet`, (I), (K1) and (K2) satisfies the covering law (`ac_of_lineMeet`). Section 8 of the paper states this without proof.
 
 ## Outline of the proof
 

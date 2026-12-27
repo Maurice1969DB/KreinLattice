@@ -63,7 +63,9 @@ Each theorem of the paper that is formalized here depends only on the standard a
 #print axioms KreinLattice.soler_iff_symSeq
 #print axioms KreinLattice.krein_theorem_sym
 
--- The covering law from a weaker axiom on lines (not in the paper).
+-- The covering law from a weaker axiom on lines (stated without proof in Section 8 of the paper).
+#print axioms KreinLattice.ord_no_iso
+#print axioms KreinLattice.lineMeet_of_ac
 #print axioms KreinLattice.ac_of_lineMeet
 #print axioms KreinLattice.krein_theorem_lineMeet
 
@@ -106,6 +108,8 @@ Each theorem of the paper that is formalized here depends only on the standard a
 #print axioms KreinLattice.Points.exchange_iff
 #print axioms KreinLattice.Points.exists_not_lineExchange
 #print axioms KreinLattice.Points.lineExchange_of_finite
+#print axioms KreinLattice.Points.exchange_of_finite
 #print axioms KreinLattice.Points.exchange_iff_of_finite
 #print axioms KreinLattice.Points.lineExchange_of_split
+#print axioms KreinLattice.Points.exchange_of_split
 #print axioms KreinLattice.Points.exchange_of_orthomodular
