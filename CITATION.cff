@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: "van Loon"
     given-names: "M. P."
-version: "1.2.0"
+version: "1.2.1"
 doi: "10.5281/zenodo.25564380"
 date-released: "2026-12-27"
 license: Apache-2.0
