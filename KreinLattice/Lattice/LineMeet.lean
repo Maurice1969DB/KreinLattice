@@ -91,7 +91,7 @@ theorem ord_no_iso {q a : α} (hq : Ordinary q) (ha : IsLatAtom a) (haq : a ≼ 
   rw [hq.1] at h2
   exact ha.1 (is_zero h2)
 
-/-- Lemma 2.3(2): below an ordinary `q`, `(x′ ⋏ q)′ ⋏ q = x`. -/
+/-- Lemma 2.3(3) of the paper: below an ordinary `q`, `(x′ ⋏ q)′ ⋏ q = x`. -/
 theorem sharp_sharp (hat : Atomistic α) {q x : α} (hq : Ordinary q) (hx : x ≼ q) :
     (x′ ⋏ q)′ ⋏ q = x := by
   have hxy : x ≼ (x′ ⋏ q)′ ⋏ q := rle_meet _ _ _ (orth_symm (meet_rle_left _ _)) hx

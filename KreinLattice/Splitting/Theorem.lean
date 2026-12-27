@@ -16,7 +16,7 @@ where `κ(x)` is the size of a maximal orthogonal family of atoms below `x`. The
    (`vectors`);
 2. the families give Hilbert bases (`basis`); equal sizes give isometries `V : P → Q` and
    `W : P′ → Q′`;
-3. `U = V ⊕ W` satisfies `[Ux, Uy] = s·[x, y]` with `s = σσ' = ττ'` (`signs_fit`);
+3. `U = V ⊕ W` satisfies `[Ux, Uy] = s·[x, y]` with `s = σσ' = ττ'` (`signs_fit`; the sign `ε` of the paper);
 4. `U` gives an automorphism of `α` (`autOf`) mapping `p` to `q`.
 -/
 

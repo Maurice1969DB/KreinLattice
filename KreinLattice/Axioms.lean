@@ -25,6 +25,13 @@ Each theorem of the paper that is formalized here depends only on the standard a
 
 -- The main theorem (both directions).
 #print axioms KreinLattice.krein_theorem
+-- Lemma 2.3(1) and (3) of the paper.
+#print axioms KreinLattice.no_isotropic_atom
+#print axioms KreinLattice.sharp_sharp
+-- Over ℍ the Krein structure with J gives Definition 4.2 of the paper.
+#print axioms KreinLattice.HForm.krein_std_ℍ
+-- The dimension κ is well defined (Section 6 of the paper).
+#print axioms KreinLattice.HForm.fam_eq
 -- Corollary 5.8 of the paper.
 #print axioms KreinLattice.krein_iff_hilbert
 -- The models exist: a Krein lattice with an isotropic atom (ℓ² with a reflection).
