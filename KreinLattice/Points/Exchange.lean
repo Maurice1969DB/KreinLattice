@@ -25,6 +25,15 @@ We show that it follows from two conditions on three points:
 Unlike the linearity condition for orthosets (Korbelář, Paseka and Vetterlein), the condition
 `MeetsHyperplanes` does not ask for a *new* point on the line, so it also holds at isotropic
 points.
+
+## Source
+
+This is not a new result. `MeetsHyperplanes` is axiom (O3) of an orthogeometry in C.-A. Faure and
+A. Frölicher, *Modern Projective Geometry* (Kluwer, 2000), Definition 14.1.1, where points
+orthogonal to themselves (null points) are allowed. The proof of `exchange_of_line` is the proof
+of their Proposition 14.2.5 (the closure of a closed subspace and a point is their join). The
+difference is that they start from a projective geometry, whereas here the lines are the sets
+`cl {a, b}` and only the exchange rule for lines is assumed.
 -/
 
 namespace KreinLattice
