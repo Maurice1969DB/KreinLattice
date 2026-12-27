@@ -93,7 +93,7 @@ Minkowski space is an example (`minkowski_example`). The scalars need not be ℝ
 of the main theorem are the lattices of closed subspaces of an infinite-dimensional Hilbert space
 over ℝ, ℂ or ℍ, with `M′ = (JM)^⊥` for a linear `J` with `J = J*` and `J² = 1`.
 
-**(K3) as a symmetry condition** (`soler_iff_symSeq`, `krein_theorem_sym`; Remark 3.5 of the
+**(K3) as a symmetry condition** (`soler_iff_symSeq`, `krein_theorem_sym`; Proposition 3.5 of the
 paper). Given (A), (I),
 (K1) and (K2), a Solèr sequence below p exists if and only if there are mutually orthogonal
 atoms a₀, a₁, … ≤ p and, for every n, an automorphism that maps aₙ to aₙ₊₁ and fixes every atom
@@ -187,8 +187,9 @@ allow it and there is no need to ask. Some starting points:
   3. Describe the automorphisms of a Krein lattice; one expects them to be unitary or
      antiunitary up to a sign of the form.
 * **Not yet formalized.**
-  1. Over ℍ, the equivalence of `HForm.KreinWithJ` with the definition of a Krein space used
-     over ℝ and ℂ (`Form.KreinSpaceStd`).
+  1. Over ℍ, that a Krein space in the form used over ℝ and ℂ (`Form.KreinSpaceStd`) satisfies
+     `HForm.KreinWithJ`, as a separate statement. The other direction is `HForm.krein_std_ℍ` in
+     `Converse/ReductionQuat.lean`.
   2. A standalone theorem that all maximal orthogonal families of atoms below a splitting
      element have the same cardinality (now contained in `Splitting/Dimension.lean`).
   3. That separability of the space implies the countability hypothesis of

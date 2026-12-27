@@ -20,7 +20,7 @@ For a lattice with (A), (I) and an element `p` with (K1), (K2), the two conditio
 * From (K3) to the symmetry: the unit vectors `eₙ`, `eₙ₊₁` can be swapped by an isometry that
   fixes everything orthogonal to both (`exists_swap`).
 
-This is Remark 3.5 of the paper.
+This is Proposition 3.5 of the paper.
 -/
 
 universe u w
