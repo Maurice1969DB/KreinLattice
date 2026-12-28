@@ -13,6 +13,7 @@ import KreinLattice.Dynamics.Distance
 import KreinLattice.Dynamics.CrossRatio
 import KreinLattice.Dynamics.Coupling
 import KreinLattice.Dynamics.FiniteDistance
+import KreinLattice.Dynamics.Unbounded
 import KreinLattice.Symmetry.Example
 import KreinLattice.Symmetry.Sequence
 import KreinLattice.Points.Counterexample
@@ -107,6 +108,7 @@ Each theorem of the paper that is formalized here depends only on the standard a
 #print axioms KreinLattice.Dynamics.cOp_bounded
 #print axioms KreinLattice.Dynamics.cOp_hilbert
 #print axioms KreinLattice.Dynamics.oml_iff_cOp
+#print axioms KreinLattice.Dynamics.exists_positive_not_oml
 #print axioms KreinLattice.Points.exchange_of_line
 #print axioms KreinLattice.Points.exchange_iff
 #print axioms KreinLattice.Points.exists_not_lineExchange

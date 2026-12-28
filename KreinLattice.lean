@@ -85,6 +85,7 @@ import KreinLattice.Dynamics.Distance
 import KreinLattice.Dynamics.CrossRatio
 import KreinLattice.Dynamics.Coupling
 import KreinLattice.Dynamics.FiniteDistance
+import KreinLattice.Dynamics.Unbounded
 import KreinLattice.Main.Forward
 import KreinLattice.Main.Isomorphism
 import KreinLattice.Main.Theorem
