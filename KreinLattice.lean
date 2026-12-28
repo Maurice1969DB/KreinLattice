@@ -92,6 +92,7 @@ import KreinLattice.Main.Theorem
 import KreinLattice.Main.Hilbert
 import KreinLattice.Main.Example
 import KreinLattice.Main.LineMeet
+import KreinLattice.Main.Reduction
 import KreinLattice.Splitting.Basic
 import KreinLattice.Splitting.Iso
 import KreinLattice.Splitting.RC

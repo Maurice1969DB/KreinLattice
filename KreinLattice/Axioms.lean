@@ -2,6 +2,7 @@ import KreinLattice.Main.Theorem
 import KreinLattice.Main.Hilbert
 import KreinLattice.Main.Example
 import KreinLattice.Main.LineMeet
+import KreinLattice.Main.Reduction
 import KreinLattice.Splitting.Corollaries
 import KreinLattice.Soler.Short
 import KreinLattice.Converse.Reduction
@@ -85,6 +86,7 @@ Each theorem of the paper that is formalized here depends only on the standard a
 #print axioms KreinLattice.HForm.reduction_krein
 #print axioms KreinLattice.HForm.reduction_ℍ
 #print axioms KreinLattice.HForm.reduction_krein_ℍ
+#print axioms KreinLattice.reduction_theorem
 
 -- Dynamics: motions of a finite-dimensional space with a hermitian form (not in the paper),
 -- and, from `isCompl_iff_bounded` on, positive elements with (K1) and (K2) and the operator C
