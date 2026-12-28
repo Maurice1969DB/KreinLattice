@@ -21,6 +21,7 @@ import KreinLattice.Points.Counterexample
 import KreinLattice.Points.Exchange
 import KreinLattice.Points.Finite
 import KreinLattice.Points.Split
+import KreinLattice.Points.Lattice
 
 /-!
 # Axiom check
@@ -120,3 +121,5 @@ Each theorem of the paper that is formalized here depends only on the standard a
 #print axioms KreinLattice.Points.lineExchange_of_split
 #print axioms KreinLattice.Points.exchange_of_split
 #print axioms KreinLattice.Points.exchange_of_orthomodular
+#print axioms KreinLattice.covering_of_lineMeet
+#print axioms KreinLattice.ac_iff_lineMeet'

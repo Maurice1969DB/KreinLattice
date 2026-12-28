@@ -114,4 +114,5 @@ import KreinLattice.Points.Counterexample
 import KreinLattice.Points.Exchange
 import KreinLattice.Points.Finite
 import KreinLattice.Points.Split
+import KreinLattice.Points.Lattice
 import KreinLattice.Axioms
